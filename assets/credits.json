@@ -1,0 +1,112 @@
+{
+  "bagel-salvado": {
+    "src": "assets/img/bagel-salvado.jpg",
+    "title": "Whole Wheat Sourdough Bagels",
+    "creator": "cheeseslave",
+    "creator_url": "https://www.flickr.com/photos/19359283@N00",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/19359283@N00/6807818649",
+    "source": "flickr"
+  },
+  "prepizza-tomate": {
+    "src": "assets/img/prepizza-tomate.jpg",
+    "title": "Pizza Margherita at Pizza hut",
+    "creator": "Peachyeung316",
+    "creator_url": "https://commons.wikimedia.org/wiki/User:Peachyeung316",
+    "license": "by-sa",
+    "license_version": "4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "foreign_landing_url": "https://commons.wikimedia.org/w/index.php?curid=94990618",
+    "source": "wikimedia"
+  },
+  "medialuna-manteca": {
+    "src": "assets/img/medialuna-manteca.jpg",
+    "title": "Pastries with coffee, Roti'O, Surabaya Pasarturi, 2025 (01)",
+    "creator": "Bahnfrend",
+    "creator_url": "https://commons.wikimedia.org/wiki/User:Bahnfrend",
+    "license": "by-sa",
+    "license_version": "4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "foreign_landing_url": "https://commons.wikimedia.org/w/index.php?curid=161278336",
+    "source": "wikimedia"
+  },
+  "croissant-baked": {
+    "src": "assets/img/croissant-baked.webp",
+    "title": "Biokaiser Frankfurt süsse Auslage (2)",
+    "creator": "Benreis",
+    "creator_url": "https://commons.wikimedia.org/wiki/User:Benreis",
+    "license": "by-sa",
+    "license_version": "4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "foreign_landing_url": "https://commons.wikimedia.org/w/index.php?curid=174057791",
+    "source": "wikimedia"
+  },
+  "gal-horno": {
+    "src": "assets/img/gal-horno.jpg",
+    "title": "20070516 Italica: bakery ovens",
+    "creator": "Wild Guru Larry",
+    "creator_url": "https://www.flickr.com/photos/79023099@N00",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/79023099@N00/3436333209",
+    "source": "flickr"
+  },
+  "gal-harina": {
+    "src": "assets/img/gal-harina.jpg",
+    "title": "Image from page 276 of 'Chile today and tomorrow' (1922)",
+    "creator": "internetarchivebookimages",
+    "creator_url": "https://www.flickr.com/people/126377022@N07",
+    "license": "by-sa",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "foreign_landing_url": "https://commons.wikimedia.org/w/index.php?curid=34322151",
+    "source": "wikimedia"
+  },
+  "gal-empaque": {
+    "src": "assets/img/gal-empaque.jpg",
+    "title": "20180920124537_IMG_4060",
+    "creator": "pockethifi",
+    "creator_url": "https://www.flickr.com/photos/31667440@N04",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/31667440@N04/42985312670",
+    "source": "flickr"
+  },
+  "gal-textura": {
+    "src": "assets/img/gal-textura.jpg",
+    "title": "Macro crust",
+    "creator": "quinn.anya",
+    "creator_url": "https://www.flickr.com/photos/53326337@N00",
+    "license": "by-sa",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/53326337@N00/2253971850",
+    "source": "flickr"
+  },
+  "gal-panes-especiales": {
+    "src": "assets/img/gal-panes-especiales.jpg",
+    "title": "DSC_9982: a table topped with trays filled with pastries",
+    "creator": "PattayaPatrol",
+    "creator_url": "https://www.flickr.com/photos/194424926@N05",
+    "license": "by-sa",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/194424926@N05/54373026328",
+    "source": "flickr"
+  },
+  "gal-facturas": {
+    "src": "assets/img/gal-facturas.jpg",
+    "title": "DFC 4093 Assorted mini cream-topped pastries",
+    "creator": "PattayaPatrol",
+    "creator_url": "https://www.flickr.com/people/PattayaPatrol",
+    "license": "by-sa",
+    "license_version": "4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "foreign_landing_url": "https://commons.wikimedia.org/w/index.php?curid=189035242",
+    "source": "wikimedia"
+  }
+}

@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PANLIFE · Fábrica de panificados en Florencio Varela</title>
+<meta name="description" content="PANLIFE — fábrica de panificados en Florencio Varela desde 1970. Baguettes, panes especiales, medialunas, facturas y prepizzas para comercios, distribuidores y empresas. Pedidos mayoristas por WhatsApp.">
+
+<link rel="icon" href="assets/img/logo-panlife.jpg" type="image/jpeg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Manrope:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap">
+
+<link rel="preload" as="image" href="assets/img/logo-panlife-transparent.png" fetchpriority="high">
+
+<link rel="stylesheet" href="styles.css?v=20260702">
+</head>
+<body>
+<a class="skip-link" href="#main">Saltar al contenido</a>
+
+<!-- Splash -->
+<div class="splash" data-splash aria-hidden="true">
+  <div class="splash-word" data-splash-word>
+    <span style="animation-delay:.05s">P</span><span style="animation-delay:.1s">A</span><span style="animation-delay:.15s">N</span><span style="animation-delay:.2s">L</span><span style="animation-delay:.25s">I</span><span style="animation-delay:.3s">F</span><span style="animation-delay:.35s">E</span>
+  </div>
+  <div class="splash-bar"><div class="splash-bar-fill"></div></div>
+</div>
+
+<!-- Cursor -->
+<div class="cursor" data-cursor aria-hidden="true">
+  <div class="cursor-ring" data-cursor-ring><span class="cursor-label" data-cursor-label></span></div>
+</div>
+
+<div class="bg-mesh" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+
+<div class="side-tag" aria-hidden="true"><span class="dot"></span>ABIERTO · LUN → DOM · 07:00 → 19:30</div>
+
+<!-- Nav -->
+<header class="nav" data-nav>
+  <div class="container nav-inner">
+    <a href="#top" class="nav-logo"><img src="assets/img/logo-panlife.jpg" alt="PANLIFE"> PANLIFE</a>
+    <nav class="nav-links" aria-label="Secciones">
+      <a href="#fabrica" data-cursor-text="leer"><span class="n">01</span> Fábrica</a>
+      <a href="#productos" data-cursor-text="productos"><span class="n">02</span> Productos</a>
+      <a href="#catalogo" data-cursor-text="pedir"><span class="n">03</span> Catálogo</a>
+      <a href="#produccion" data-cursor-text="producción"><span class="n">04</span> Producción</a>
+      <a href="#galeria" data-cursor-text="ver"><span class="n">05</span> Galería</a>
+      <a href="#mayoristas" data-cursor-text="cotizar"><span class="n">06</span> Mayoristas</a>
+      <a href="#contacto" data-cursor-text="escribir"><span class="n">07</span> Contacto</a>
+    </nav>
+    <button class="cart-btn" data-cart-open aria-label="Ver carrito de pedido" data-cursor-text="carrito">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2.5 3h2l2.2 11.4a2 2 0 0 0 2 1.6h8.6a2 2 0 0 0 2-1.6L21 7H6"/></svg>
+      <span class="cart-badge" data-cart-badge hidden>0</span>
+    </button>
+    <a class="btn btn-primary nav-cta" data-wa-link href="https://wa.me/5491139103726?text=Hola%20PANLIFE%2C%20quisiera%20solicitar%20una%20cotizaci%C3%B3n%20de%20productos." target="_blank" rel="noopener" data-cursor-text="WhatsApp">Cotizar</a>
+    <button class="nav-burger" data-nav-burger aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<nav class="nav-mobile" data-nav-mobile aria-label="Menú móvil">
+  <a href="#fabrica"><span class="n">01</span> Fábrica</a>
+  <a href="#productos"><span class="n">02</span> Productos</a>
+  <a href="#catalogo"><span class="n">03</span> Catálogo</a>
+  <a href="#produccion"><span class="n">04</span> Producción</a>
+  <a href="#galeria"><span class="n">05</span> Galería</a>
+  <a href="#mayoristas"><span class="n">06</span> Mayoristas</a>
+  <a href="#contacto"><span class="n">07</span> Contacto</a>
+  <button class="btn btn-ghost" data-cart-open type="button">Ver mi pedido <span class="cart-badge" data-cart-badge-mobile hidden>0</span></button>
+  <a class="btn btn-whatsapp" data-wa-link href="https://wa.me/5491139103726" target="_blank" rel="noopener">WhatsApp</a>
+</nav>
+
+<!-- Carrito -->
+<div class="cart-overlay" data-cart-overlay aria-hidden="true"></div>
+<aside class="cart-drawer" data-cart-drawer aria-hidden="true" aria-label="Tu pedido">
+  <div class="cart-drawer-head">
+    <h3>Tu pedido</h3>
+    <button class="cart-close" data-cart-close aria-label="Cerrar carrito">✕</button>
+  </div>
+  <p class="cart-empty" data-cart-empty>Todavía no agregaste productos. Elegí cantidades en la sección <a href="#catalogo" data-cart-close-link>Catálogo</a>.</p>
+  <div class="cart-items" data-cart-items></div>
+  <div class="cart-drawer-footer" data-cart-footer hidden>
+    <p class="cart-total-label"><span data-cart-count>0</span> producto(s) en tu pedido</p>
+    <button class="btn btn-whatsapp" data-cart-checkout data-cursor-text="WhatsApp">Finalizar pedido por WhatsApp</button>
+    <button class="cart-clear" data-cart-clear type="button">Vaciar pedido</button>
+  </div>
+</aside>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="container hero-inner">
+      <img class="hero-logo reveal" src="assets/img/logo-panlife-transparent.png" alt="PANLIFE — Soluciones en Panificados" fetchpriority="high" loading="eager" decoding="sync" width="1024" height="1024">
+      <p class="kicker hero-kicker reveal"><span class="eyebrow-dot"></span>Fábrica de panificados · Producción industrial / Calidad y abastecimiento</p>
+      <h1 class="hero-title reveal">
+        <span class="line1">Pan</span>
+        <span class="line2">Life.</span>
+      </h1>
+      <p class="hero-tagline reveal">Panificados elaborados con calidad, escala y compromiso.</p>
+      <div class="hero-ctas reveal">
+        <a class="btn btn-primary" data-wa-link href="https://wa.me/5491139103726?text=Hola%20PANLIFE%2C%20quisiera%20solicitar%20una%20cotizaci%C3%B3n%20de%20productos." target="_blank" rel="noopener" data-cursor-text="cotizar">Solicitar cotización</a>
+        <a class="btn btn-ghost" href="#productos" data-cursor-text="ver">Ver productos</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Marquee hero -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track" data-marquee>
+      <div class="marquee-item"><span class="sep">·</span>Panificados industriales</div>
+      <div class="marquee-item"><span class="sep">·</span>Producción a escala</div>
+      <div class="marquee-item"><span class="sep">·</span>Control de calidad</div>
+      <div class="marquee-item"><span class="sep">·</span>Distribución mayorista</div>
+      <div class="marquee-item"><span class="sep">·</span>Materias primas seleccionadas</div>
+      <div class="marquee-item"><span class="sep">·</span>Abastecimiento confiable</div>
+      <div class="marquee-item"><span class="sep">·</span>Panificados industriales</div>
+      <div class="marquee-item"><span class="sep">·</span>Producción a escala</div>
+      <div class="marquee-item"><span class="sep">·</span>Control de calidad</div>
+      <div class="marquee-item"><span class="sep">·</span>Distribución mayorista</div>
+      <div class="marquee-item"><span class="sep">·</span>Materias primas seleccionadas</div>
+      <div class="marquee-item"><span class="sep">·</span>Abastecimiento confiable</div>
+    </div>
+  </div>
+
+  <!-- 01 · La fábrica -->
+  <section class="section" id="fabrica">
+    <div class="section-watermark" aria-hidden="true">01</div>
+    <div class="container fabrica-grid">
+      <div class="fabrica-collage reveal">
+        <span class="fabrica-ribbon">EST. 1970</span>
+        <img class="c1" src="assets/img/produccion-medialunas-crudas.jpg" alt="Elaboración de masas en la planta PANLIFE" loading="lazy" decoding="async">
+        <img class="c2" src="assets/img/produccion-bandejas-2.jpg" alt="Bandejas de producción industrial PANLIFE" loading="lazy" decoding="async">
+        <img class="c3" src="assets/img/pan-panini.jpg" alt="Pan Panini recién horneado" loading="lazy" decoding="async">
+      </div>
+      <div class="fabrica-copy">
+        <p class="fabrica-aside-label reveal">Industria · Calidad · Producción</p>
+        <h2 class="fabrica-title reveal">Panificados pensados para abastecer todos los días.</h2>
+        <p class="fabrica-quote reveal">"Del horno a tu negocio, con calidad constante."</p>
+        <p class="fabrica-lead reveal">Panificados elaborados con calidad, tecnología y compromiso para abastecer a comercios, distribuidores e industrias.</p>
+        <p class="fabrica-support reveal">Desde nuestra planta en Florencio Varela producimos a escala industrial, sin resignar el cuidado artesanal en cada etapa de elaboración.</p>
+        <dl class="fabrica-defs reveal">
+          <div><dt>Producción</dt><dd>Panificados industriales</dd></div>
+          <div><dt>Clientes</dt><dd>Comercios, distribuidores y empresas</dd></div>
+          <div><dt>Calidad</dt><dd>Procesos controlados</dd></div>
+          <div><dt>Distribución</dt><dd>Mayorista / B2B</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 · Productos -->
+  <section class="showcase" id="productos" data-showcase>
+    <div class="container showcase-head">
+      <div>
+        <p class="section-num" style="color:var(--gold-soft)">02 · Catálogo</p>
+        <h2 class="reveal">Productos</h2>
+      </div>
+      <p class="showcase-progress"><span data-showcase-current>01</span> / <span data-showcase-total>10</span></p>
+    </div>
+    <div class="showcase-pin" data-showcase-pin>
+      <div class="showcase-track" data-products aria-label="Catálogo de productos PANLIFE"></div>
+    </div>
+    <p class="showcase-hint">Desliza para ver el catálogo completo →</p>
+
+    <div class="marquee marquee-products" aria-hidden="true">
+      <div class="marquee-track is-reverse" data-marquee-products></div>
+    </div>
+  </section>
+
+  <!-- 03 · Catálogo (pedido con carrito) -->
+  <section class="section catalogo" id="catalogo">
+    <div class="section-watermark" aria-hidden="true">03</div>
+    <div class="container">
+      <p class="section-num">03 · Armá tu pedido</p>
+      <h2 class="section-title reveal">Catálogo</h2>
+      <p class="catalogo-lead reveal">Elegí los productos y las cantidades que necesitás. Los vamos sumando a tu pedido y al final lo enviás por WhatsApp, ya ordenado.</p>
+      <div class="cat-grid" data-catalog></div>
+    </div>
+  </section>
+
+  <!-- 04 · Producción -->
+  <section class="section" id="produccion">
+    <div class="section-watermark" aria-hidden="true">04</div>
+    <div class="container">
+      <p class="section-num">04 · Cómo trabajamos</p>
+      <h2 class="section-title reveal">Producción con calidad constante</h2>
+      <div class="produccion-list" data-production></div>
+    </div>
+  </section>
+
+  <!-- 05 · Galería -->
+  <section class="section galeria" id="galeria">
+    <div class="section-watermark" aria-hidden="true">05</div>
+    <div class="galeria-head">
+      <p class="section-num">05 · Detrás de escena</p>
+      <h2 class="section-title reveal">Galería de producción</h2>
+    </div>
+    <div class="galeria-rails" data-gallery-rails>
+      <div class="rail"><div class="rail-track" data-rail="0"></div></div>
+      <div class="rail"><div class="rail-track is-slow" data-rail="1"></div></div>
+      <div class="rail"><div class="rail-track is-reverse" data-rail="2"></div></div>
+    </div>
+  </section>
+
+  <!-- 06 · Pedidos mayoristas -->
+  <section class="section" id="mayoristas">
+    <div class="section-watermark" aria-hidden="true">06</div>
+    <div class="container">
+      <p class="section-num">06 · Pedidos mayoristas</p>
+      <div class="mayoristas-card reveal" data-tilt>
+        <img src="assets/img/deposito-distribucion.jpg" alt="Depósito y distribución mayorista PANLIFE" loading="lazy" decoding="async">
+        <div class="mayoristas-body">
+          <h2 class="mayoristas-title">Abastecemos tu negocio con la calidad de siempre.</h2>
+          <p class="mayoristas-copy">Desde 1970, PANLIFE produce panificados para panaderías, supermercados, comercios, distribuidores y empresas. Desde nuestra planta en Florencio Varela, trabajamos con procesos controlados, materias primas seleccionadas y una producción constante para ofrecer un abastecimiento confiable y de calidad.</p>
+          <div class="mayoristas-ctas">
+            <a class="btn btn-whatsapp" data-wa-link href="https://wa.me/5491139103726?text=Hola%20PANLIFE%2C%20quisiera%20solicitar%20una%20cotizaci%C3%B3n%20por%20mayor." target="_blank" rel="noopener" data-cursor-text="WhatsApp">Solicitar cotización por WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07 · Contacto -->
+  <section class="section" id="contacto">
+    <div class="section-watermark" aria-hidden="true">07</div>
+    <div class="container">
+      <p class="section-num">07 · Contacto</p>
+      <h2 class="section-title reveal">Hablemos de tu pedido</h2>
+      <div class="contacto-grid">
+        <form class="form" data-contact-form novalidate>
+          <div class="field">
+            <span class="field-num">01</span>
+            <label for="f-nombre">Nombre</label>
+            <input id="f-nombre" name="nombre" type="text" required autocomplete="name">
+          </div>
+          <div class="field">
+            <span class="field-num">02</span>
+            <label for="f-telefono">Teléfono</label>
+            <input id="f-telefono" name="telefono" type="tel" required autocomplete="tel">
+          </div>
+          <div class="field">
+            <span class="field-num">03</span>
+            <label for="f-empresa">Empresa / Comercio</label>
+            <input id="f-empresa" name="empresa" type="text" autocomplete="organization">
+          </div>
+          <div class="field">
+            <span class="field-num">04</span>
+            <label for="f-mensaje">Mensaje</label>
+            <textarea id="f-mensaje" name="mensaje" rows="3"></textarea>
+          </div>
+          <div class="form-submit">
+            <button type="submit" class="btn btn-primary" data-cursor-text="enviar">Enviar consulta</button>
+            <p class="form-alt">...o escribinos directamente por <a data-wa-link href="https://wa.me/5491139103726" target="_blank" rel="noopener">WhatsApp →</a></p>
+          </div>
+        </form>
+        <aside class="contact-panel" data-contact-panel>
+          <div class="contact-item"><span class="k">Teléfono</span><span class="v" data-field="phoneDisplay">+54 11 3910-3726</span></div>
+          <div class="contact-item"><span class="k">WhatsApp</span><span class="v"><a data-wa-link href="https://wa.me/5491139103726" target="_blank" rel="noopener" data-field="whatsappDisplay">+54 11 3910-3726</a></span></div>
+          <div class="contact-item"><span class="k">Instagram</span><span class="v"><a href="https://instagram.com/panlife.arg" target="_blank" rel="noopener" data-field="instagram">@panlife.arg</a></span></div>
+          <div class="contact-item"><span class="k">Dirección</span><span class="v" data-field="address">Río Turbio 3769, Florencio Varela, Buenos Aires</span></div>
+          <div class="contact-item"><span class="k">Horario</span><span class="v" data-field="hours">Lunes a domingo · 07:00 → 19:30</span></div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer-display" aria-hidden="true">
+    <span>PANLIFE</span><span>·</span><span>PANLIFE</span><span>·</span><span>PANLIFE</span><span>·</span><span>PANLIFE</span><span>·</span><span>PANLIFE</span><span>·</span><span>PANLIFE</span><span>·</span>
+  </div>
+  <div class="container footer-grid">
+    <div class="footer-col">
+      <h3>Cómo llegar</h3>
+      <p data-field="address">Río Turbio 3769</p>
+      <p>Florencio Varela, Buenos Aires</p>
+      <div class="footer-map">
+        <iframe title="Mapa PANLIFE" loading="lazy" data-map-embed src="https://www.google.com/maps?q=Rio+Turbio+3769,+Florencio+Varela,+Buenos+Aires&output=embed"></iframe>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h3>Contacto</h3>
+      <a href="tel:+541139103726" data-field="phoneDisplay">Teléfono: +54 11 3910-3726</a>
+      <a data-wa-link href="https://wa.me/5491139103726" target="_blank" rel="noopener">WhatsApp: +54 11 3910-3726</a>
+      <a href="https://instagram.com/panlife.arg" target="_blank" rel="noopener">Instagram: @panlife.arg</a>
+    </div>
+    <div class="footer-col">
+      <h3>Horarios</h3>
+      <p>Lunes a domingo</p>
+      <p>07:00 → 19:30</p>
+    </div>
+  </div>
+  <div class="container footer-legal">
+    <p>© 2026 PANLIFE. Todos los derechos reservados.</p>
+    <p><a href="creditos.html">Créditos de imágenes</a></p>
+    <a class="back-top" href="#top" data-cursor-text="arriba">↑ Volver arriba</a>
+  </div>
+</footer>
+
+<script defer src="lib/gsap.min.js"></script>
+<script defer src="lib/ScrollTrigger.min.js"></script>
+<script defer src="lib/manifest.js"></script>
+<script defer src="main.js?v=20260702"></script>
+</body>
+</html>

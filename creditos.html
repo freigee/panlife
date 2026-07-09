@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Créditos fotográficos · PANLIFE</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/img/logo-panlife.jpg" type="image/jpeg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap">
+<link rel="stylesheet" href="styles.css?v=20260702">
+<style>
+  .credits-main { max-width: 860px; margin-inline: auto; padding: clamp(6rem,10vw,8rem) 1.4rem 5rem; }
+  .credits-back { font-family: var(--mono); font-size: .8rem; color: var(--ink-soft); }
+  .credits-main h1 { font-size: clamp(2.2rem,5vw,3.2rem); margin-top: 1.4rem; }
+  .credits-intro { color: var(--ink-soft); margin-top: 1rem; max-width: 60ch; }
+  .credits-list { margin-top: 2.4rem; display: grid; gap: 1rem; }
+  .credits-list li { border-top: 1px solid var(--line); padding-block: 1rem; font-size: .92rem; color: var(--ink-soft); }
+  .credits-list strong { color: var(--ink); font-family: var(--serif); font-size: 1.1rem; display: block; margin-bottom: .2rem; }
+  .credits-list a { color: var(--olive); font-weight: 600; }
+  .credits-list a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+<div class="bg-mesh" aria-hidden="true"></div>
+<main class="credits-main">
+  <a class="credits-back" href="index.html">← Volver a PANLIFE</a>
+  <h1>Créditos fotográficos</h1>
+  <p class="credits-intro">Algunas imágenes de este sitio son fotografías reales de la planta PANLIFE. Las fotos de productos que aún no contamos en catálogo propio provienen de Openverse bajo licencias Creative Commons y serán reemplazadas por fotografía propia.</p>
+  <ul class="credits-list" data-credits></ul>
+</main>
+<script defer src="lib/credits-render.js?v=20260702"></script>
+</body>
+</html>
